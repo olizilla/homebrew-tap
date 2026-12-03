@@ -1,8 +1,8 @@
 class Ods < Formula
   desc "Fetch, query, cite and reproduce NHS ODS data as verifiable Parquet"
   homepage "https://ods.fyi"
-  url "https://github.com/olizilla/ods/archive/refs/tags/v0.2.4.tar.gz"
-  sha256 "a38f6ade03c7de2080cc6d682d1ecc00124734ec1afcf63b40e0bd454ad68d89"
+  url "https://github.com/olizilla/ods/archive/refs/tags/v0.2.5.tar.gz"
+  sha256 "b83ed615e1b12e895750a923ed7eeefc636e926849b9743acb1be80e420addc6"
   license "MIT"
   head "https://github.com/olizilla/ods.git", branch: "main"
 
