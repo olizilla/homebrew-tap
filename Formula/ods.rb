@@ -8,8 +8,9 @@ class Ods < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/olizilla/tap"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b732a135ee43cd0e60d786ff5c6bc93c83074144fb89dd8f7fbf1399e308470f"
-    sha256 cellar: :any,                 x86_64_linux:  "c982609978f28d9b91e84793600d9f72d8dafcdd3085caac1bf829ec0cafba2c"
+    manifest_sha256 "a424dd33aa2d5caef10f4b748c55258157d3d7bd036b01703f7033595d7bc528"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "29b833112f376143f9df399676a365c659fb58443d0db48b20dce4f8d4c96801"
+    sha256 cellar: :any,                 x86_64_linux:  "55b087580ddd1b0ecb1c2fe17c6ed28cf3373bea20e4507ecb0fea5aa923df5f"
   end
 
   depends_on "rust" => :build
